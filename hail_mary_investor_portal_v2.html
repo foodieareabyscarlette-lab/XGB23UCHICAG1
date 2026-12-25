@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1220">
+<title>Hail Mary | Private Investor Portal</title>
+<style>
+:root{--bg:#0a1220;--side:#0d1829;--panel:#111f33;--panel2:#162840;--line:#293c56;--text:#edf3fb;--muted:#9aadc4;--blue:#8abaff;--teal:#69d7c4;--gold:#e5c17c;--red:#f09b9b;--radius:15px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.62 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit}a{color:var(--blue);text-decoration:none}.layout{display:grid;grid-template-columns:258px minmax(0,1fr);min-height:100vh}.sidebar{height:100vh;position:sticky;top:0;overflow:auto;background:var(--side);border-right:1px solid var(--line);padding:23px 15px}.brand{display:flex;align-items:center;gap:11px;padding:3px 10px 23px;border-bottom:1px solid var(--line)}.mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#b4d6ff,#5f91ce);color:#0b1727;display:grid;place-items:center;font-weight:900;letter-spacing:-1px}.brand strong{font-size:13px;letter-spacing:.12em;display:block}.brand small{font-size:9px;color:#8298b4;letter-spacing:.16em;text-transform:uppercase}.navgroup{margin:22px 9px 8px;color:#6f86a3;font-size:9px;letter-spacing:.17em;font-weight:800;text-transform:uppercase}.nav{display:grid;gap:3px}.nav button{width:100%;border:0;background:transparent;color:#aebdd0;text-align:left;padding:9px 10px;border-radius:8px;display:flex;align-items:center;gap:11px;cursor:pointer;font-size:12px}.nav button:hover,.nav button.active{background:#1b2d46;color:#fff}.nav .n{width:20px;color:#7189a6;font-size:9px}.nav .navtag{margin-left:auto;color:#7189a6;font-size:9px}.sidebottom{border-top:1px solid var(--line);margin:25px 9px 0;padding-top:15px;color:#6e829c;font-size:10px}.main{min-width:0}.top{height:62px;position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,54px);background:#0a1220eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.crumb{font-size:10px;color:#8fa4be;letter-spacing:.12em}.topright{display:flex;gap:8px;align-items:center}.status{border:1px solid #3c5878;border-radius:99px;padding:4px 9px;color:#bdd0e6;font-size:9px;text-transform:uppercase;letter-spacing:.1em}.btn{border:1px solid #3b5574;background:#172a43;color:#dce8f6;border-radius:8px;padding:8px 11px;font-size:11px;cursor:pointer}.btn:hover{background:#203a5b}.btn.primary{background:#d8eaff;color:#0b1727;border-color:#d8eaff;font-weight:750}.mobile{display:none}.content{max-width:1400px;margin:auto;padding:35px clamp(18px,4vw,54px) 70px}.page{display:none;animation:appear .2s ease}.page.active{display:block}@keyframes appear{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}.eyebrow{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);font-weight:800}.pagehead{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:23px}.pagehead h1{font-size:clamp(28px,4vw,43px);line-height:1.12;letter-spacing:-.045em;margin:7px 0 8px;font-weight:650}.pagehead p{color:var(--muted);font-size:12px;max-width:650px;margin:0}.headnote{font-size:10px;color:#7f95b0;text-align:right;white-space:nowrap}.hero{padding:34px;border:1px solid #314b69;border-radius:18px;background:radial-gradient(ellipse at 85% 0%,#203d5f 0%,transparent 42%),linear-gradient(135deg,#142943,#101d30);margin-bottom:17px}.hero h1{font-size:clamp(36px,5vw,59px);line-height:1.05;letter-spacing:-.055em;margin:13px 0 14px}.hero h1 span{color:var(--blue)}.hero p{color:#b6c6d8;max-width:700px;font-size:14px}.herofoot{display:flex;flex-wrap:wrap;gap:26px;margin-top:27px}.herofoot small{display:block;color:#849ab5;font-size:9px;letter-spacing:.1em}.herofoot b{font-size:11px;font-weight:600}.grid{display:grid;gap:13px}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:linear-gradient(145deg,#14243a,#101c2e);border:1px solid var(--line);border-radius:var(--radius);padding:18px;min-width:0}.card h3{font-size:13px;margin:0 0 12px;font-weight:650}.card p{font-size:12px;color:#b1c0d2;margin:7px 0}.metric .label{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#8fa4be;font-weight:750}.metric .value{font-size:30px;line-height:1.2;letter-spacing:-.045em;font-weight:670;margin:8px 0 3px}.metric .sub{font-size:10px;color:var(--muted)}.metric .positive{color:var(--teal)}.sectiontitle{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:27px 0 13px}.sectiontitle h2{font-size:18px;margin:0;letter-spacing:-.025em}.sectiontitle p{font-size:10px;color:var(--muted);margin:0}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:11px}table{border-collapse:collapse;width:100%;min-width:570px;background:#101c2e}th,td{padding:11px 13px;text-align:left;border-bottom:1px solid #283b54;font-size:11px;vertical-align:top}th{background:#172941;color:#a9bbd0;font-size:9px;text-transform:uppercase;letter-spacing:.1em}td{color:#d2deeb}tr:last-child td{border:0}.tag{display:inline-block;border:1px solid #3b5776;border-radius:5px;padding:2px 7px;font-size:9px;color:#c0d2e7;white-space:nowrap}.tag.good{border-color:#286c64;color:#79dfcd}.tag.warn{border-color:#80643d;color:#edc77d}.tag.bad{border-color:#784a4a;color:#f3a1a1}.bars{display:grid;gap:13px}.barrow{display:grid;grid-template-columns:125px 1fr 48px;gap:10px;align-items:center;font-size:10px;color:#b6c5d7}.track{height:8px;border-radius:20px;background:#263a54;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#5489c8,#91c2ff);border-radius:20px}.fill.teal{background:linear-gradient(90deg,#2c9a8c,#70ddc9)}.fill.gold{background:linear-gradient(90deg,#9b7339,#e7c27b)}.callout{border-left:3px solid var(--gold);background:#1b2736;padding:12px 15px;border-radius:0 9px 9px 0;color:#c4d0dd;font-size:11px;margin-top:14px}.callout.blue{border-color:var(--blue);background:#14243a}.callout.green{border-color:var(--teal);background:#132a2d}.muted{color:var(--muted)}.tiny{font-size:9px;color:#8297b0}.architecture{display:grid;grid-template-columns:1fr 25px 1fr 25px 1fr;gap:8px;align-items:center}.archcol{display:grid;gap:8px}.node{border:1px solid #3b5574;background:#182b44;border-radius:9px;padding:12px;text-align:center}.node b{display:block;font-size:11px}.node span{font-size:9px;color:#9eb1c8}.arrow{color:#7099c7;text-align:center;font-size:19px}.rolegrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.role{border:1px solid var(--line);background:#172940;border-radius:9px;padding:12px}.role b{display:block;font-size:11px}.role span{font-size:9px;color:var(--muted)}.risk{display:flex;gap:11px;padding:12px 0;border-bottom:1px solid var(--line)}.risk:last-child{border:0}.riskmark{width:25px;height:25px;flex:0 0 25px;display:grid;place-items:center;border-radius:7px;background:#3b2a2b;color:#f0a0a0;font-weight:800}.risk b{font-size:11px}.risk p{font-size:10px;margin:3px 0;color:var(--muted)}.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.phase{padding:13px;border-top:2px solid #5b8bc1;background:#14243a;border-radius:0 0 9px 9px}.phase small{font-size:9px;color:var(--teal);text-transform:uppercase;letter-spacing:.1em}.phase b{display:block;font-size:12px;margin:6px 0}.phase p{font-size:10px;color:var(--muted)}.invoice{min-height:170px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#182940,#101c2e);border:1px dashed #536985;border-radius:12px;padding:17px}.invoice .icon{width:34px;height:34px;border-radius:9px;background:#243a56;display:grid;place-items:center;color:#b9d4f5;font-size:17px}.invoice b{font-size:12px}.invoice span{font-size:10px;color:var(--muted)}.auditrow{display:grid;grid-template-columns:1.2fr 110px 1.8fr;gap:15px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center;font-size:11px}.auditrow:last-child{border:0}.score{font-size:10px;color:var(--teal);font-weight:750}.footer{display:flex;justify-content:space-between;gap:20px;padding:25px 0;color:#70849f;font-size:9px}.auth{position:fixed;inset:0;z-index:30;background:radial-gradient(ellipse at 20% 10%,#1a385b,#0a1220 58%);display:grid;place-items:center;padding:18px}.authbox{width:min(420px,100%);padding:32px;background:#122137;border:1px solid #3b5574;border-radius:18px;box-shadow:0 30px 90px #0009}.authbox h2{font-size:23px;margin:23px 0 4px}.authbox p{color:var(--muted);font-size:11px}.field{display:grid;gap:6px;margin:13px 0}.field label{font-size:10px;color:#b8c7d9}.field input{width:100%;padding:11px 12px;border-radius:8px;border:1px solid #3d5675;background:#0a1525;color:#fff;outline:none}.field input:focus{border-color:var(--blue)}.authbox button{width:100%;padding:12px;margin-top:7px}.error{color:#ffaaaa;font-size:10px;min-height:18px}.authnote{border-top:1px solid var(--line);padding-top:13px;margin-top:16px;font-size:9px!important}.hidden{display:none!important}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,1fr)}.rolegrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.layout{display:block}.sidebar{position:fixed;z-index:12;left:-270px;width:258px;transition:left .2s}.sidebar.open{left:0}.mobile{display:inline-block}.content{padding-top:25px}.pagehead{display:block}.headnote{text-align:left;margin-top:8px}.g3,.g2{grid-template-columns:1fr}.architecture{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}.rolegrid{grid-template-columns:repeat(2,1fr)}.phases{grid-template-columns:repeat(2,1fr)}.auditrow{grid-template-columns:1fr 90px}.auditrow span:last-child{grid-column:1/-1}.topright .status{display:none}}
+@media print{.sidebar,.top,.auth{display:none!important}.layout{display:block}.page{display:none!important}.page.active{display:block!important}.content{padding:0}.card,.hero,.phase,.node{background:white!important;color:#111!important;box-shadow:none;border:1px solid #aaa}.card p,.muted,.tiny,.phase p{color:#444!important}.pagehead h1,h2,h3,b,td{color:#111!important}body{background:white;color:#111}.callout{background:#f5f5f5;color:#222}.tablewrap,table{background:#fff}th{background:#eee;color:#111}td{color:#111}}
+</style>
+</head>
+<body>
+<div class="auth" id="auth">
+ <div class="authbox">
+  <div class="brand"><div class="mark">HM</div><div><strong>HAIL MARY</strong><small>Private investor portal</small></div></div>
+  <h2>Confidential report access</h2><p>Enter your authorised credentials to access the investor, financial and technical review.</p>
+  <form id="loginForm"><div class="field"><label for="uid">Access ID</label><input id="uid" autocomplete="username" placeholder="Access ID" required></div><div class="field"><label for="pwd">Password</label><input id="pwd" type="password" autocomplete="current-password" placeholder="Password" required></div><div class="error" id="error"></div><button class="btn primary">Enter report</button></form>
+  <p class="authnote">Presentation access gate only. Credentials are embedded in this static HTML and can be inspected. Do not publish this file or confidential data in a public repository. Use server-side authentication for real confidentiality.</p>
+ </div>
+</div>
+<div class="layout hidden" id="app">
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="mark">HM</div><div><strong>HAIL MARY</strong><small>Investor intelligence</small></div></div>
+ <div class="navgroup">Executive</div><nav class="nav">
+  <button class="active" data-page="dashboard"><span class="n">01</span>Executive dashboard</button>
+  <button data-page="investment"><span class="n">02</span>Investment thesis</button>
+  <button data-page="business"><span class="n">03</span>Business model</button>
+ </nav>
+ <div class="navgroup">Technology & product</div><nav class="nav">
+  <button data-page="technology"><span class="n">04</span>Technology overview</button>
+  <button data-page="codebase"><span class="n">05</span>Codebase intelligence</button>
+  <button data-page="architecture"><span class="n">06</span>Enterprise architecture</button>
+  <button data-page="capacity"><span class="n">07</span>Capacity & performance</button>
+  <button data-page="product"><span class="n">08</span>Product & admin systems</button>
+ </nav>
+ <div class="navgroup">Finance & assurance</div><nav class="nav">
+  <button data-page="financials"><span class="n">09</span>Financial overview</button>
+  <button data-page="invoices"><span class="n">10</span>Invoices <span class="navtag">Pending</span></button>
+  <button data-page="audit"><span class="n">11</span>Technical audit</button>
+  <button data-page="security"><span class="n">12</span>Security & compliance</button>
+  <button data-page="governance"><span class="n">13</span>Governance & controls</button>
+ </nav>
+ <div class="navgroup">Execution</div><nav class="nav">
+  <button data-page="roadmap"><span class="n">14</span>Development roadmap</button>
+  <button data-page="data-room"><span class="n">15</span>Investor data room</button>
+  <button data-page="methodology"><span class="n">16</span>Methodology & notes</button>
+ </nav>
+ <div class="sidebottom">PRIVATE & CONFIDENTIAL<br>Management discussion draft · v2.0<br>25 December 2026</div>
+</aside>
+<main class="main">
+ <header class="top"><div class="crumb"><button class="btn mobile" id="menu">☰</button> &nbsp; HAIL MARY / <span id="crumb">EXECUTIVE DASHBOARD</span></div><div class="topright"><span class="status">Confidential · Internal circulation</span><button class="btn" onclick="window.print()">Print current page</button><button class="btn" id="logout">Sign out</button></div></header>
+ <div class="content">
+  <section class="page active" id="page-dashboard">
+   <div class="hero"><div class="eyebrow">Investor intelligence · Corporate overview</div><h1>Organised wholesale.<br><span>Engineered for scale.</span></h1><p>Hail Mary is a B2B wholesale marketplace concept bringing supplier discovery, bulk procurement, vendor operations and transport coordination into a unified digital workflow.</p><div class="herofoot"><div><small>OPERATING BASE</small><b>Arc Sion · Noida Sector 2</b></div><div><small>PROPOSED CLOUD REGION</small><b>AWS Asia Pacific · Mumbai</b></div><div><small>ASSESSMENT STATUS</small><b>Pre-production review</b></div><div><small>DOCUMENT VERSION</small><b>2.0 · 25 Dec 2026</b></div></div></div>
+   <div class="grid g4">
+    <div class="card metric"><div class="label">Archive files</div><div class="value">274</div><div class="sub">ZIP entries, excluding folders</div></div>
+    <div class="card metric"><div class="label">Application source files</div><div class="value">200</div><div class="sub">TS / TSX / JS / JSX / CSS-family</div></div>
+    <div class="card metric"><div class="label">Source-code lines</div><div class="value">32,881</div><div class="sub">Measured from supplied archive</div></div>
+    <div class="card metric"><div class="label">API route handlers</div><div class="value">45</div><div class="sub">Route files identified</div></div>
+   </div>
+   <div class="grid g3" style="margin-top:13px">
+    <div class="card metric"><div class="label">Management project-cost estimate</div><div class="value">$621</div><div class="sub">Approximately ₹57,669 · unverified</div></div>
+    <div class="card metric"><div class="label">Prisma data models</div><div class="value">16</div><div class="sub">Schema model declarations</div></div>
+    <div class="card metric"><div class="label">Planned codebase scale</div><div class="value">430,000</div><div class="sub">Lines · proposed programme target, not current code</div></div>
+   </div>
+   <div class="sectiontitle"><h2>Executive assessment</h2><p>Initial archive-based technical review</p></div>
+   <div class="grid g2">
+    <div class="card"><h3>What is already established</h3><p>• Broad role-based marketplace foundation</p><p>• 45 API route-handler files and 16 Prisma models</p><p>• Buyer, vendor, transport, sales and admin workflows represented in the source and project documentation</p><p>• Next.js / React / TypeScript application foundation</p></div>
+    <div class="card"><h3>What should be prioritised next</h3><p>• Strict build and compiler verification</p><p>• PostgreSQL migration and production data controls</p><p>• Automated test coverage and load testing</p><p>• Independent security review and controlled production deployment</p></div>
+   </div>
+   <div class="callout blue">The strongest investment narrative is not that the current build is already a fully scaled enterprise platform. It is that a substantial product foundation exists, with a defined path to harden, extend and operate it as an enterprise-grade marketplace.</div>
+  </section>
+
+  <section class="page" id="page-investment">
+   <div class="pagehead"><div><div class="eyebrow">01 / Capital narrative</div><h1>Investment thesis</h1><p>A structured case for developing the platform into a trusted procurement and fulfilment layer for fragmented wholesale markets.</p></div><div class="headnote">STRATEGIC OVERVIEW</div></div>
+   <div class="grid g2">
+    <div class="card"><h3>Market inefficiency</h3><p>Wholesale procurement can involve fragmented supplier discovery, inconsistent product information, manual quotation, fragmented logistics and limited order visibility. Hail Mary is designed to consolidate these workflows.</p></div>
+    <div class="card"><h3>Platform proposition</h3><p>A multi-sided marketplace that combines product discovery, bulk pricing, vendor order management, sales-assisted ordering and transport coordination in one operating environment.</p></div>
+    <div class="card"><h3>Potential strategic advantages</h3><p>Role-specific workflow design, structured catalogue data, repeat procurement relationships, operational insights and the potential to standardise fulfilment processes across markets.</p></div>
+    <div class="card"><h3>Value creation pathway</h3><p>Validate a focused geography and category set; improve supplier density and fulfilment reliability; establish repeat buyer behaviour; then expand categories and regions based on unit economics.</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Investment case: evidence and proof points</h2><p>Evidence-led, not promotional claims</p></div>
+   <div class="tablewrap"><table><thead><tr><th>Investment dimension</th><th>Current evidence</th><th>Next proof point</th></tr></thead><tbody>
+    <tr><td>Product foundation</td><td><span class="tag good">Source code supplied</span></td><td>Acceptance-tested buyer-to-delivery journey</td></tr>
+    <tr><td>Technology depth</td><td><span class="tag good">45 API routes · 16 models</span></td><td>Test coverage, code review and production build</td></tr>
+    <tr><td>Supplier network</td><td><span class="tag warn">Not evidenced in archive</span></td><td>Signed onboarding records and active vendor metrics</td></tr>
+    <tr><td>Customer demand</td><td><span class="tag warn">Not evidenced in archive</span></td><td>Paid orders, retention and repeat-purchase cohorts</td></tr>
+    <tr><td>Economics</td><td><span class="tag warn">Model inputs outstanding</span></td><td>Contribution margin and acquisition payback</td></tr>
+   </tbody></table></div>
+   <div class="callout">No market size, revenue forecast, valuation or return multiple is asserted in this version because validated market, transaction and cost inputs were not supplied.</div>
+  </section>
+
+  <section class="page" id="page-business">
+   <div class="pagehead"><div><div class="eyebrow">02 / Commercial design</div><h1>Business model</h1><p>Marketplace operating logic, monetisation opportunities and the operating metrics required to establish a sustainable model.</p></div></div>
+   <div class="grid g3">
+    <div class="card"><h3>Buyer side</h3><p>Bulk buyers discover products, compare supplier offers, place orders and monitor delivery progress.</p></div>
+    <div class="card"><h3>Vendor side</h3><p>Wholesalers manage product listings, bulk tiers, inventory indicators and orders containing their items.</p></div>
+    <div class="card"><h3>Fulfilment side</h3><p>Transport partners receive assigned deliveries and update fulfilment status through a dedicated role workflow.</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Potential monetisation architecture</h2><p>Options for validation; not current realised revenue</p></div>
+   <div class="tablewrap"><table><thead><tr><th>Revenue stream</th><th>Mechanism</th><th>Commercial validation required</th></tr></thead><tbody>
+    <tr><td>Marketplace commission</td><td>Percentage or fixed fee on completed orders</td><td>Vendor willingness, category margins and take-rate sensitivity</td></tr>
+    <tr><td>Vendor services</td><td>Premium placement, analytics or subscription tools</td><td>Vendor ROI and willingness to pay</td></tr>
+    <tr><td>Logistics coordination</td><td>Service fee or disclosed fulfilment margin</td><td>Lane-level costs, delivery density and claims</td></tr>
+    <tr><td>Enterprise procurement</td><td>Managed procurement / account service</td><td>Contract value, service levels and account economics</td></tr>
+    <tr><td>Lead / RFQ services</td><td>Qualified buyer demand routed to suppliers</td><td>Lead conversion, quality and supplier pricing</td></tr>
+   </tbody></table></div>
+   <div class="sectiontitle"><h2>Core operating KPIs</h2></div>
+   <div class="grid g4">
+    <div class="card metric"><div class="label">GMV</div><div class="value">₹—</div><div class="sub">Requires live transaction data</div></div>
+    <div class="card metric"><div class="label">Net revenue</div><div class="value">₹—</div><div class="sub">Requires fee and settlement data</div></div>
+    <div class="card metric"><div class="label">Repeat buyer rate</div><div class="value">—%</div><div class="sub">Requires cohort analytics</div></div>
+    <div class="card metric"><div class="label">Fulfilment rate</div><div class="value">—%</div><div class="sub">Requires verified order events</div></div>
+   </div>
+  </section>
+
+  <section class="page" id="page-technology">
+   <div class="pagehead"><div><div class="eyebrow">03 / Engineering foundation</div><h1>Technology overview</h1><p>Technology inventory derived from package metadata, application files and the submitted project documentation.</p></div></div>
+   <div class="grid g3">
+    <div class="card"><h3>Application framework</h3><p><b>Next.js 16</b><br>App Router application structure with React 19 and TypeScript 5.</p></div>
+    <div class="card"><h3>Interface layer</h3><p><b>Tailwind CSS 4</b><br>Radix UI primitives, Framer Motion, GSAP and Lucide React.</p></div>
+    <div class="card"><h3>Data access</h3><p><b>Prisma ORM 6</b><br>Current Prisma schema declares SQLite. A PostgreSQL production transition is proposed.</p></div>
+    <div class="card"><h3>Client state</h3><p>Zustand and TanStack Query are listed in project dependencies for application state and data fetching.</p></div>
+    <div class="card"><h3>Identity layer</h3><p>README describes custom PBKDF2 password hashing and JWT-cookie authentication. Security controls require independent verification.</p></div>
+    <div class="card"><h3>Service surface</h3><p>45 API route handlers across authentication, catalogue, order, vendor, transport, sales and administrative workflows.</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Technology maturity observations</h2></div>
+   <div class="tablewrap"><table><thead><tr><th>Area</th><th>Archive observation</th><th>Assessment</th></tr></thead><tbody>
+    <tr><td>Framework baseline</td><td>Modern Next.js / React / TypeScript stack</td><td><span class="tag good">Established</span></td></tr>
+    <tr><td>ORM and schema</td><td>Prisma schema with 16 models; SQLite provider</td><td><span class="tag warn">Migration required</span></td></tr>
+    <tr><td>Build gate</td><td>TypeScript build errors are ignored in next.config.ts</td><td><span class="tag bad">Must remediate</span></td></tr>
+    <tr><td>Automated tests</td><td>No test/spec files found in archive scan</td><td><span class="tag bad">Coverage gap</span></td></tr>
+    <tr><td>Deployment</td><td>Build and production operation not executed in this audit</td><td><span class="tag warn">Not verified</span></td></tr>
+   </tbody></table></div>
+  </section>
+
+  <section class="page" id="page-codebase">
+   <div class="pagehead"><div><div class="eyebrow">04 / Static archive analysis</div><h1>Codebase intelligence</h1><p>Measured inventory of the submitted source archive, alongside a clearly separated proposed engineering scale target.</p></div><div class="headnote">SOURCE: SUBMITTED ZIP ARCHIVE</div></div>
+   <div class="grid g4">
+    <div class="card metric"><div class="label">Total archive entries</div><div class="value">274</div><div class="sub">Files, excluding directories</div></div>
+    <div class="card metric"><div class="label">Application code files</div><div class="value">200</div><div class="sub">90 TSX · 72 TS · 21 JSX · 17 CSS</div></div>
+    <div class="card metric"><div class="label">Code and style lines</div><div class="value">32,881</div><div class="sub">Raw lines across selected extensions</div></div>
+    <div class="card metric"><div class="label">All readable text lines</div><div class="value">37,816</div><div class="sub">Includes config and documentation</div></div>
+   </div>
+   <div class="grid g2" style="margin-top:13px">
+    <div class="card"><h3>Source file distribution</h3><div class="bars">
+     <div class="barrow"><span>TSX</span><div class="track"><div class="fill" style="width:100%"></div></div><b>90</b></div>
+     <div class="barrow"><span>TypeScript</span><div class="track"><div class="fill" style="width:80%"></div></div><b>72</b></div>
+     <div class="barrow"><span>JSX</span><div class="track"><div class="fill" style="width:24%"></div></div><b>21</b></div>
+     <div class="barrow"><span>CSS</span><div class="track"><div class="fill teal" style="width:19%"></div></div><b>17</b></div>
+     <div class="barrow"><span>JSON</span><div class="track"><div class="fill gold" style="width:23%"></div></div><b>20</b></div>
+    </div><p class="tiny">Other archive entries include media, lockfiles, configuration and documentation.</p></div>
+    <div class="card"><h3>Source volume</h3><div class="metric"><div class="label">Source code characters</div><div class="value">1.38m</div></div><div class="bars" style="margin-top:15px">
+     <div class="barrow"><span>Code / styles</span><div class="track"><div class="fill" style="width:87%"></div></div><b>32,881</b></div>
+     <div class="barrow"><span>All text</span><div class="track"><div class="fill teal" style="width:100%"></div></div><b>37,816</b></div>
+    </div><p class="tiny">All text characters measured: 1,800,728. Counts are raw and are not equivalent to unique business logic or effort.</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Engineering scale programme</h2><p>Proposed scope target · not existing code</p></div>
+   <div class="card"><div class="grid g2"><div class="metric"><div class="label">Current measured code lines</div><div class="value">32,881</div><div class="sub">Archive-derived baseline</div></div><div class="metric"><div class="label">Proposed programme target</div><div class="value" style="color:var(--blue)">430,000</div><div class="sub">Long-range engineering scope target</div></div></div>
+    <div class="callout blue">The 430,000-line figure is a planning target only. It is not a current codebase metric, a committed delivery quantity or a quality indicator. The programme should be justified by requirements, tested capabilities, maintainability and operational outcomes—not by line count alone.</div>
+   </div>
+   <div class="sectiontitle"><h2>Observed application structure</h2></div>
+   <div class="tablewrap"><table><thead><tr><th>Directory / area</th><th>Files identified</th><th>Role</th></tr></thead><tbody>
+    <tr><td>src/app</td><td>49</td><td>Application routes, pages and API surface</td></tr>
+    <tr><td>src/components</td><td>125</td><td>Reusable interface components</td></tr>
+    <tr><td>src/lib</td><td>20</td><td>Shared application utilities and services</td></tr>
+    <tr><td>prisma</td><td>2</td><td>Database schema and supporting data assets</td></tr>
+   </tbody></table></div>
+  </section>
+
+  <section class="page" id="page-architecture">
+   <div class="pagehead"><div><div class="eyebrow">05 / Proposed target state</div><h1>Enterprise architecture</h1><p>A cloud-first production design with the Noida Sector 2 office serving as the operating and technical administration base.</p></div></div>
+   <div class="card"><div class="architecture">
+    <div class="archcol"><div class="node"><b>Web & mobile clients</b><span>Buyer · Vendor · Transport · Sales · Admin</span></div><div class="node"><b>Arc Sion · Noida Sector 2</b><span>Operations · IT administration · secure access</span></div></div>
+    <div class="arrow">→</div>
+    <div class="archcol"><div class="node"><b>CloudFront + AWS WAF</b><span>Edge delivery · web filtering · TLS</span></div><div class="node"><b>Application Load Balancer</b><span>Health checks · traffic distribution</span></div><div class="node"><b>Amazon EC2</b><span>Containerised application services</span></div></div>
+    <div class="arrow">→</div>
+    <div class="archcol"><div class="node"><b>Amazon RDS PostgreSQL</b><span>Managed relational database</span></div><div class="node"><b>Amazon S3</b><span>Images · documents · exports</span></div><div class="node"><b>CloudWatch / Backup</b><span>Logs · metrics · recovery</span></div></div>
+   </div><p class="tiny">Logical concept only. Detailed VPC, subnet, AZ, encryption, access and disaster recovery design is a required engineering deliverable.</p></div>
+   <div class="grid g3" style="margin-top:13px">
+    <div class="card"><h3>Compute</h3><p>Amazon EC2 application instances, deployment automation, health checks and controlled releases.</p></div>
+    <div class="card"><h3>Data platform</h3><p>Amazon RDS for PostgreSQL, managed backups, encryption, monitoring and planned high availability.</p></div>
+    <div class="card"><h3>Delivery & security</h3><p>CloudFront, S3, AWS WAF, IAM least privilege, CloudWatch and centralised operational alerts.</p></div>
+   </div>
+   <div class="callout blue">The office is not represented as the production data centre. Proposed production hosting is cloud-based in AWS Mumbai, subject to final architecture, cost and compliance review.</div>
+  </section>
+
+  <section class="page" id="page-capacity">
+   <div class="pagehead"><div><div class="eyebrow">06 / Performance engineering</div><h1>Capacity & performance</h1><p>Illustrative workload modelling and the measurement plan required to make defensible capacity statements.</p></div></div>
+   <div class="grid g2">
+    <div class="card"><h3>Relative growth scenarios</h3><div class="bars">
+     <div class="barrow"><span>Initial validation</span><div class="track"><div class="fill" style="width:8%"></div></div><b>1×</b></div>
+     <div class="barrow"><span>Growth stage</span><div class="track"><div class="fill" style="width:32%"></div></div><b>4×</b></div>
+     <div class="barrow"><span>Regional expansion</span><div class="track"><div class="fill teal" style="width:64%"></div></div><b>10×</b></div>
+     <div class="barrow"><span>National scale</span><div class="track"><div class="fill gold" style="width:100%"></div></div><b>25×</b></div>
+    </div><p class="tiny">Relative workload multipliers only; not user or RPS commitments.</p></div>
+    <div class="card"><h3>Test workload dimensions</h3><p>• Authenticated concurrent sessions</p><p>• Catalogue and search throughput</p><p>• Checkout, payment and order-write contention</p><p>• Media delivery and object storage</p><p>• Database query latency and connection pools</p><p>• Peak traffic, queue depth and background jobs</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Interactive traffic assumption model</h2><p>Change the inputs to explore a workload scenario</p></div>
+   <div class="card"><div class="grid g3">
+    <div class="field"><label>Monthly active users</label><input id="users" type="number" min="1" value="10000"></div>
+    <div class="field"><label>Sessions per user / month</label><input id="sessions" type="number" min="1" value="8"></div>
+    <div class="field"><label>Requests per session</label><input id="requests" type="number" min="1" value="25"></div>
+   </div><div class="grid g3">
+    <div class="metric"><div class="label">Monthly requests</div><div class="value" id="monthly">2.00m</div></div>
+    <div class="metric"><div class="label">Average requests / sec</div><div class="value" id="average">0.77</div></div>
+    <div class="metric"><div class="label">Peak planning RPS¹</div><div class="value" id="peak">7.72</div></div>
+   </div><p class="tiny">¹ Ten times average traffic used solely as a planning multiplier. It is not a performance result or capacity guarantee.</p></div>
+   <div class="callout">A maximum-user or uptime claim requires a documented environment, realistic workload mix, load-test evidence, p95/p99 latency, error rate, database saturation and recovery behaviour. None is asserted from static source inspection.</div>
+  </section>
+
+  <section class="page" id="page-product">
+   <div class="pagehead"><div><div class="eyebrow">07 / Operating surface</div><h1>Product & admin systems</h1><p>Functional areas described by the project documentation and represented in the application route inventory.</p></div></div>
+   <div class="card"><h3>Five role-based workspaces</h3><div class="rolegrid">
+    <div class="role"><b>Buyer</b><span>Browse, cart, checkout, orders, reviews and wishlist</span></div>
+    <div class="role"><b>Vendor</b><span>Product CRUD, bulk tiers and order visibility</span></div>
+    <div class="role"><b>Transport</b><span>Assigned deliveries and status changes</span></div>
+    <div class="role"><b>Sales</b><span>Lead orders and commission workflow</span></div>
+    <div class="role"><b>Admin</b><span>Overview, products, vendors, transport, sales and orders</span></div>
+   </div></div>
+   <div class="sectiontitle"><h2>Administrative API surface</h2><p>Route files identified in archive</p></div>
+   <div class="tablewrap"><table><thead><tr><th>Module</th><th>Route families found</th><th>Count / notes</th></tr></thead><tbody>
+    <tr><td>Authentication</td><td>Login, logout, signup, session, Supabase sync</td><td>5 route handlers</td></tr>
+    <tr><td>Catalogue</td><td>Products, categories, deals, testimonials, markets</td><td>Multiple route handlers</td></tr>
+    <tr><td>Orders & RFQ</td><td>Orders, assignment, payment, RFQ, questions and reviews</td><td>Multiple route handlers</td></tr>
+    <tr><td>Role operations</td><td>Vendor, transport and sales order / product operations</td><td>Multiple route handlers</td></tr>
+    <tr><td>Administration</td><td>Stats, products, vendors, transport, sales, payments, RFQ, exports</td><td>Multiple route handlers</td></tr>
+   </tbody></table></div>
+   <div class="callout">Route-file presence is not proof of fully functioning user journeys. The next acceptance cycle should test each role with seeded data and explicit permission boundaries.</div>
+  </section>
+
+  <section class="page" id="page-financials">
+   <div class="pagehead"><div><div class="eyebrow">08 / Financial information</div><h1>Financial overview</h1><p>Historical project-cost estimate and proposed production cost categories, with no unsupported revenue or valuation assumptions.</p></div></div>
+   <div class="grid g2">
+    <div class="card metric"><div class="label">Management-provided project cost</div><div class="value">$621</div><div class="sub">Unverified estimate</div></div>
+    <div class="card metric"><div class="label">Indicative INR equivalent</div><div class="value">₹57,669</div><div class="sub">At illustrative ₹92.8642 / USD</div></div>
+   </div>
+   <div class="callout">The $621 amount is a management-provided estimate, not an audited expenditure figure. Reconciliation requires invoices, payment records, developer statements and accounting support.</div>
+   <div class="sectiontitle"><h2>Proposed production cost centres</h2><p>Vendor quotations and sizing required</p></div>
+   <div class="tablewrap"><table><thead><tr><th>Cost centre</th><th>Proposed platform</th><th>Primary billing drivers</th><th>Status</th></tr></thead><tbody>
+    <tr><td>Application compute</td><td>Amazon EC2</td><td>Instance type, hours, autoscaling</td><td><span class="tag warn">Sizing required</span></td></tr>
+    <tr><td>Managed database</td><td>Amazon RDS PostgreSQL</td><td>Instance, storage, backups, HA</td><td><span class="tag warn">Sizing required</span></td></tr>
+    <tr><td>Object storage</td><td>Amazon S3</td><td>Stored GB, requests, lifecycle</td><td><span class="tag warn">Usage dependent</span></td></tr>
+    <tr><td>Edge delivery</td><td>CloudFront</td><td>Data transfer and requests</td><td><span class="tag warn">Usage dependent</span></td></tr>
+    <tr><td>Security & observability</td><td>AWS WAF / CloudWatch</td><td>Rules, logs, metrics, retention</td><td><span class="tag warn">Policy dependent</span></td></tr>
+    <tr><td>Backup & recovery</td><td>RDS / AWS Backup</td><td>Retention and recovery objectives</td><td><span class="tag warn">Policy dependent</span></td></tr>
+    <tr><td>Office operations</td><td>Arc Sion · Noida Sector 2</td><td>Network, power, devices, support</td><td><span class="tag warn">Inputs pending</span></td></tr>
+   </tbody></table></div>
+   <div class="sectiontitle"><h2>Financial model inputs required</h2></div>
+   <div class="grid g3"><div class="card"><h3>Revenue drivers</h3><p>GMV, take rate, vendor subscription, logistics fees, enterprise contracts and repeat order frequency.</p></div><div class="card"><h3>Variable costs</h3><p>Payment processing, delivery, returns, support, discounts, vendor incentives and dispute losses.</p></div><div class="card"><h3>Fixed costs</h3><p>Engineering, cloud baseline, security, compliance, office, customer operations and sales.</p></div></div>
+  </section>
+
+  <section class="page" id="page-invoices">
+   <div class="pagehead"><div><div class="eyebrow">09 / Finance operations</div><h1>Invoices & supporting documents</h1><p>Document register for project expenditure, infrastructure commitments and professional services.</p></div><div class="headnote">DOCUMENTS NOT YET UPLOADED</div></div>
+   <div class="grid g3">
+    <div class="invoice"><div class="icon">▤</div><div><b>Development invoice</b><br><span>Waiting for the invoice to be generated</span></div><span class="tag warn">Pending generation</span></div>
+    <div class="invoice"><div class="icon">▤</div><div><b>Cloud infrastructure invoice</b><br><span>Waiting for the invoice to be generated</span></div><span class="tag warn">Pending generation</span></div>
+    <div class="invoice"><div class="icon">▤</div><div><b>Software & licensing invoice</b><br><span>Waiting for the invoice to be generated</span></div><span class="tag warn">Pending generation</span></div>
+    <div class="invoice"><div class="icon">▤</div><div><b>Security assessment invoice</b><br><span>Waiting for the invoice to be generated</span></div><span class="tag warn">Pending generation</span></div>
+    <div class="invoice"><div class="icon">▤</div><div><b>Office & equipment invoice</b><br><span>Waiting for the invoice to be generated</span></div><span class="tag warn">Pending generation</span></div>
+    <div class="invoice"><div class="icon">▤</div><div><b>Professional services invoice</b><br><span>Waiting for the invoice to be generated</span></div><span class="tag warn">Pending generation</span></div>
+   </div>
+   <div class="callout">These are placeholders for future supporting documents. They are not invoices, purchase orders, liabilities or evidence of payment. Upload the original issued documents before marking any item as received or paid.</div>
+  </section>
+
+  <section class="page" id="page-audit">
+   <div class="pagehead"><div><div class="eyebrow">10 / Independent-style internal review</div><h1>Technical audit & findings</h1><p>Internal static audit of the supplied project archive. Positive findings are recognised, while material gaps remain visible for investor scrutiny.</p></div><div class="headnote">SCOPE: STATIC REVIEW · NOT PENETRATION TEST</div></div>
+   <div class="grid g4">
+    <div class="card metric"><div class="label">Archive inventory</div><div class="value">274</div><div class="sub positive">Measured</div></div>
+    <div class="card metric"><div class="label">API route handlers</div><div class="value">45</div><div class="sub positive">Measured</div></div>
+    <div class="card metric"><div class="label">Data models</div><div class="value">16</div><div class="sub positive">Measured</div></div>
+    <div class="card metric"><div class="label">Test files found</div><div class="value">0</div><div class="sub">Coverage not evidenced</div></div>
+   </div>
+   <div class="sectiontitle"><h2>Audit workpaper</h2><p>Qualitative rating is limited to inspected evidence</p></div>
+   <div class="card">
+    <div class="auditrow"><b>Application framework and stack</b><span class="score">Established</span><span>Modern Next.js, React and TypeScript foundation; broad UI dependency ecosystem.</span></div>
+    <div class="auditrow"><b>Role-based product design</b><span class="score">Positive</span><span>Five role families documented with corresponding application/API areas.</span></div>
+    <div class="auditrow"><b>API breadth</b><span class="score">Positive</span><span>45 route-handler files identified across core commerce and administrative operations.</span></div>
+    <div class="auditrow"><b>Data model coverage</b><span class="score">Positive</span><span>16 Prisma models cover accounts, vendors, products, orders, payments, RFQ and related entities.</span></div>
+    <div class="auditrow"><b>Build integrity</b><span class="score" style="color:var(--red)">Remediation</span><span>TypeScript build errors are ignored in next.config.ts; remove bypass and resolve errors.</span></div>
+    <div class="auditrow"><b>Automated quality assurance</b><span class="score" style="color:var(--red)">Gap</span><span>No test/spec files found in archive scan. Add unit, integration and end-to-end coverage.</span></div>
+    <div class="auditrow"><b>Database readiness</b><span class="score" style="color:var(--gold)">Transition</span><span>Schema declares SQLite; production PostgreSQL migration and rehearsals remain necessary.</span></div>
+    <div class="auditrow"><b>Production operations</b><span class="score" style="color:var(--gold)">Unverified</span><span>No deployment, monitoring, backup restoration or load-test evidence supplied.</span></div>
+   </div>
+   <div class="sectiontitle"><h2>Overall audit conclusion</h2></div>
+   <div class="callout green">The codebase demonstrates a substantial functional foundation for a multi-role wholesale marketplace. The breadth of the application surface and data model is a positive starting point. The appropriate conclusion is “promising pre-production foundation requiring hardening,” not “production-certified enterprise platform.”</div>
+   <div class="callout">This review is an internal static inspection of the supplied archive. It is not an independent external audit, source-code quality certification, penetration test, legal compliance opinion or operational assurance report.</div>
+  </section>
+
+  <section class="page" id="page-security">
+   <div class="pagehead"><div><div class="eyebrow">11 / Risk management</div><h1>Security & compliance</h1><p>Security architecture and assurance work required before production launch.</p></div></div>
+   <div class="grid g2">
+    <div class="card"><h3>Identity and access</h3><p>Role-based authorisation, secure password hashing, session expiry, MFA for privileged accounts, account recovery and login throttling.</p></div>
+    <div class="card"><h3>Application security</h3><p>Input validation, output encoding, CSRF controls, secure cookies, dependency scanning, secrets management and API rate limiting.</p></div>
+    <div class="card"><h3>Data protection</h3><p>Encryption in transit and at rest, least-privilege database access, retention rules, backup protection and controlled data exports.</p></div>
+    <div class="card"><h3>Operational resilience</h3><p>Central logs, alerting, incident response, vulnerability remediation, restore tests, disaster recovery and change control.</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Security workplan</h2></div>
+   <div class="tablewrap"><table><thead><tr><th>Control</th><th>Required evidence</th><th>Status</th></tr></thead><tbody>
+    <tr><td>Independent penetration test</td><td>Signed scope, findings register and retest</td><td><span class="tag warn">Not supplied</span></td></tr>
+    <tr><td>Secrets management</td><td>Secret inventory, rotation and environment controls</td><td><span class="tag warn">Verify</span></td></tr>
+    <tr><td>Role permission matrix</td><td>Tested endpoint and UI authorisation matrix</td><td><span class="tag warn">Verify</span></td></tr>
+    <tr><td>Backup restoration</td><td>Recorded restore exercise and recovery time</td><td><span class="tag warn">Not supplied</span></td></tr>
+    <tr><td>Dependency security</td><td>SBOM, vulnerability scan and remediation SLA</td><td><span class="tag warn">Not supplied</span></td></tr>
+    <tr><td>Privacy and legal review</td><td>Reviewed privacy notice, terms and applicable obligations</td><td><span class="tag warn">Professional review</span></td></tr>
+   </tbody></table></div>
+   <div class="callout">The README references legal documents and IT Act considerations. Their existence in a project is not equivalent to legal compliance. Counsel should review applicable Indian data protection, consumer, tax, payments and marketplace obligations before launch.</div>
+  </section>
+
+  <section class="page" id="page-governance">
+   <div class="pagehead"><div><div class="eyebrow">12 / Corporate controls</div><h1>Governance & operating controls</h1><p>Recommended decision rights, auditability and reporting disciplines for an investor-facing operating company.</p></div></div>
+   <div class="grid g3">
+    <div class="card"><h3>Financial governance</h3><p>Invoice register, approval matrix, monthly close, bank reconciliation, vendor payment controls and documented expenditure ownership.</p></div>
+    <div class="card"><h3>Technology governance</h3><p>Protected branches, peer review, release approvals, change logs, incident management and production access reviews.</p></div>
+    <div class="card"><h3>Commercial governance</h3><p>Vendor onboarding checks, buyer terms, pricing approval, service levels, dispute handling and supplier performance review.</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Recommended monthly board pack</h2></div>
+   <div class="tablewrap"><table><thead><tr><th>Report</th><th>Key measures</th><th>Owner</th></tr></thead><tbody>
+    <tr><td>Commercial performance</td><td>GMV, revenue, order volume, repeat rate and pipeline</td><td>Commercial lead</td></tr>
+    <tr><td>Operations</td><td>Fulfilment, delivery times, cancellations and disputes</td><td>Operations lead</td></tr>
+    <tr><td>Financial position</td><td>Cash, burn, payables, receivables and budget variance</td><td>Finance lead</td></tr>
+    <tr><td>Technology</td><td>Availability, incidents, deployment frequency and defects</td><td>Engineering lead</td></tr>
+    <tr><td>Risk & compliance</td><td>Open audit findings, security events and remediation</td><td>Risk owner</td></tr>
+   </tbody></table></div>
+  </section>
+
+  <section class="page" id="page-roadmap">
+   <div class="pagehead"><div><div class="eyebrow">13 / Delivery strategy</div><h1>Development roadmap</h1><p>Expansion programme from a working code foundation toward an enterprise-grade wholesale operating platform.</p></div></div>
+   <div class="phases">
+    <div class="phase"><small>Phase 01 · Stabilise</small><b>Engineering baseline</b><p>Build verification, strict TypeScript, lint remediation, dependency audit, secrets review and environment separation.</p></div>
+    <div class="phase"><small>Phase 02 · Enterprise core</small><b>Data & cloud migration</b><p>PostgreSQL migration, AWS network design, EC2, RDS, S3, monitoring, backups and deployment automation.</p></div>
+    <div class="phase"><small>Phase 03 · Assurance</small><b>Quality & security</b><p>Test suites, permission reviews, security assessment, performance testing, recovery drill and runbooks.</p></div>
+    <div class="phase"><small>Phase 04 · Market release</small><b>Controlled launch</b><p>Vendor onboarding, buyer pilot, payment reconciliation, delivery KPIs, support processes and reporting.</p></div>
+   </div>
+   <div class="sectiontitle"><h2>Long-range engineering programme</h2><p>430,000-line planning target</p></div>
+   <div class="card"><div class="grid g2"><div class="metric"><div class="label">Measured current source lines</div><div class="value">32,881</div></div><div class="metric"><div class="label">Long-range planned scope marker</div><div class="value" style="color:var(--blue)">430,000</div></div></div>
+    <p>Potential workstreams include procurement workflows, supplier intelligence, enterprise account management, multi-region operations, analytics, workflow automation, integration services, observability, audit tooling and mobile interfaces.</p>
+    <div class="callout blue">The target should be decomposed into epics, requirements, service boundaries and acceptance criteria. Actual code volume will be an output of justified scope—not a delivery KPI.</div>
+   </div>
+   <div class="callout green">Production launch gate: critical tests pass, role permissions are verified, backups restore successfully, security findings are addressed, and a monitored pilot demonstrates reliable order-to-delivery completion.</div>
+  </section>
+
+  <section class="page" id="page-data-room">
+   <div class="pagehead"><div><div class="eyebrow">14 / Investor documentation</div><h1>Investor data room</h1><p>Index of materials to assemble for formal investor diligence. Items shown as pending have not been provided in the current report package.</p></div></div>
+   <div class="tablewrap"><table><thead><tr><th>Document</th><th>Purpose</th><th>Status</th></tr></thead><tbody>
+    <tr><td>Corporate incorporation and ownership</td><td>Entity, cap table, beneficial ownership</td><td><span class="tag warn">Pending</span></td></tr>
+    <tr><td>Intellectual property assignment</td><td>Confirm company ownership of code and product assets</td><td><span class="tag warn">Pending</span></td></tr>
+    <tr><td>Developer and contractor agreements</td><td>Scope, payment, confidentiality and IP assignment</td><td><span class="tag warn">Pending</span></td></tr>
+    <tr><td>Historical project invoices</td><td>Support the stated development-cost estimate</td><td><span class="tag warn">Pending</span></td></tr>
+    <tr><td>Cloud vendor proposals</td><td>Production infrastructure cost and service commitments</td><td><span class="tag warn">Pending</span></td></tr>
+    <tr><td>Security assessment</td><td>Independent security posture and remediation</td><td><span class="tag warn">Pending</span></td></tr>
+    <tr><td>Commercial pipeline and contracts</td><td>Validate buyer and supplier traction</td><td><span class="tag warn">Pending</span></td></tr>
+    <tr><td>Financial model</td><td>Revenue, margin, cashflow, runway and scenarios</td><td><span class="tag warn">Pending</span></td></tr>
+   </tbody></table></div>
+   <div class="callout">A formal investor data room should be access-controlled, versioned and supported by source documents. This HTML report is an index and narrative document, not a substitute for primary evidence.</div>
+  </section>
+
+  <section class="page" id="page-methodology">
+   <div class="pagehead"><div><div class="eyebrow">15 / Disclosure</div><h1>Methodology & notes</h1><p>Scope, data provenance and limitations governing interpretation of this report.</p></div></div>
+   <div class="tablewrap"><table><thead><tr><th>Item</th><th>Source / basis</th><th>Presentation treatment</th></tr></thead><tbody>
+    <tr><td>Archive inventory</td><td>Static scan of supplied ZIP file</td><td>Observed file counts</td></tr>
+    <tr><td>Code lines</td><td>Raw split-line count for TS, TSX, JS, JSX and CSS-family files</td><td>32,881 measured lines</td></tr>
+    <tr><td>All text lines</td><td>UTF-8 readable text files in selected source/config/documentation formats</td><td>37,816 measured lines</td></tr>
+    <tr><td>API handlers</td><td>Files named route.ts in submitted archive</td><td>45 route-handler files</td></tr>
+    <tr><td>Data models</td><td>Prisma schema declarations</td><td>16 models</td></tr>
+    <tr><td>Project cost</td><td>Management estimate supplied by project owner</td><td>USD 621; not independently reconciled</td></tr>
+    <tr><td>FX</td><td>Indicative reference conversion used in draft</td><td>₹92.8642 per USD; not a settlement quote</td></tr>
+    <tr><td>430,000 lines</td><td>Proposed future engineering programme target</td><td>Not existing code or committed scope</td></tr>
+    <tr><td>AWS architecture</td><td>Proposed target-state architecture</td><td>Not represented as deployed or purchased</td></tr>
+   </tbody></table></div>
+   <div class="sectiontitle"><h2>Technical audit methodology</h2></div>
+   <div class="card"><p>The supplied ZIP archive was inventoried programmatically. File types, readable text, source line counts, route-handler files, application directory distribution, Prisma models, package metadata, README documentation and selected configuration were inspected.</p><p>The audit did not execute the application, install dependencies, run the production build, execute browser workflows, run automated tests, conduct a penetration test, inspect a live deployment or validate third-party service accounts.</p></div>
+   <div class="sectiontitle"><h2>Reference documentation</h2></div>
+   <div class="card"><p>Project source package: <b>hail-mary-site-translations(1).zip</b></p><p>Core inspected files: README.md, package.json, next.config.ts, prisma/schema.prisma and src/app API route inventory.</p><p>AWS references: <a href="https://aws.amazon.com/ec2/" target="_blank" rel="noopener">EC2</a> · <a href="https://aws.amazon.com/rds/postgresql/" target="_blank" rel="noopener">RDS PostgreSQL</a> · <a href="https://aws.amazon.com/s3/" target="_blank" rel="noopener">S3</a> · <a href="https://aws.amazon.com/cloudfront/" target="_blank" rel="noopener">CloudFront</a> · <a href="https://aws.amazon.com/waf/" target="_blank" rel="noopener">AWS WAF</a>.</p><p class="tiny">This report is a management discussion and internal technical assessment draft. It is not an audit opinion, valuation, securities offering document, legal opinion, vendor quotation or assurance of future performance.</p></div>
+  </section>
+  <footer class="footer"><span>HAIL MARY · PRIVATE & CONFIDENTIAL</span><span>Investor intelligence portal · v2.0</span></footer>
+ </div>
+</main>
+</div>
+<script>
+const USERS=[{id:"Hyper Voice",pw:"DC99559955"},{id:"Arronstone",pw:"Arronstone99559955"}];
+const auth=document.getElementById("auth"),app=document.getElementById("app");
+function enter(){auth.classList.add("hidden");app.classList.remove("hidden");}
+if(sessionStorage.getItem("hm_access")==="yes")enter();
+document.getElementById("loginForm").addEventListener("submit",e=>{e.preventDefault();const id=document.getElementById("uid").value.trim(),pw=document.getElementById("pwd").value;if(USERS.some(u=>u.id===id&&u.pw===pw)){sessionStorage.setItem("hm_access","yes");document.getElementById("error").textContent="";enter();}else document.getElementById("error").textContent="Access denied. Check the supplied credentials.";});
+document.getElementById("logout").addEventListener("click",()=>{sessionStorage.removeItem("hm_access");location.reload();});
+document.getElementById("menu").addEventListener("click",()=>document.getElementById("sidebar").classList.toggle("open"));
+const labels={dashboard:"EXECUTIVE DASHBOARD",investment:"INVESTMENT THESIS",business:"BUSINESS MODEL",technology:"TECHNOLOGY OVERVIEW",codebase:"CODEBASE INTELLIGENCE",architecture:"ENTERPRISE ARCHITECTURE",capacity:"CAPACITY & PERFORMANCE",product:"PRODUCT & ADMIN SYSTEMS",financials:"FINANCIAL OVERVIEW",invoices:"INVOICES",audit:"TECHNICAL AUDIT",security:"SECURITY & COMPLIANCE",governance:"GOVERNANCE & CONTROLS",roadmap:"DEVELOPMENT ROADMAP","data-room":"INVESTOR DATA ROOM",methodology:"METHODOLOGY & NOTES"};
+function showPage(name){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id==="page-"+name));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===name));document.getElementById("crumb").textContent=labels[name]||"REPORT";document.getElementById("sidebar").classList.remove("open");history.replaceState(null,"","#"+name);window.scrollTo({top:0,behavior:"instant"});}
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+const start=location.hash.slice(1);if(labels[start])showPage(start);
+function fmt(n){if(n>=1e9)return(n/1e9).toFixed(2)+"b";if(n>=1e6)return(n/1e6).toFixed(2)+"m";if(n>=1e3)return(n/1e3).toFixed(1)+"k";return n.toFixed(2);}
+function calc(){let u=Math.max(1,+document.getElementById("users").value||1),s=Math.max(1,+document.getElementById("sessions").value||1),r=Math.max(1,+document.getElementById("requests").value||1),m=u*s*r,a=m/(30*24*3600);document.getElementById("monthly").textContent=fmt(m);document.getElementById("average").textContent=a.toFixed(2);document.getElementById("peak").textContent=(a*10).toFixed(2);}
+["users","sessions","requests"].forEach(id=>document.getElementById(id).addEventListener("input",calc));calc();
+</script>
+</body></html>
